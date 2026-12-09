@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grounded-or-not"
+version = "0.1.0"
+description = "Deterministic claim-level grounding checker for AI support answers against a reference policy."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+grounded-check = "grounded_checker.cli:main"
